@@ -1,0 +1,22 @@
+{
+    "vmix_ip": "10.20.20.73",
+    "default_send": "NoPushButton3",
+    "buttons": {
+        "Pushbtn3_Start": "Function=CutDirect&Input=CAM2",
+        "Pushbtn3_Stop": "Function=CutDirect&Input=CAM1",
+        "Pushbtn3_Horn": "Function=CutDirect&Input=CAM3",
+        "Pushbtn3_TimePlus": "Function=CutDirect&Input=CAM4",
+        "Pushbtn3_TimeMinus": "",
+        "Pushbtn3_ScoreA": "",
+        "Pushbtn3_FoulA": "",
+        "Pushbtn3_TimeOutA": "",
+        "Pushbtn3_ScoreB": "",
+        "Pushbtn3_FoulB": "",
+        "Pushbtn3_TimeOutB": "",
+        "button_11": "",
+        "button_12": "",
+        "button_13": "",
+        "button_14": "",
+        "button_15": ""
+    }
+}

@@ -1,0 +1,12 @@
+# GUI
+PyQt5==5.15.10
+
+# Networking
+aiohttp==3.9.1
+websockets==12.0
+
+# Async support
+qasync==0.27.1
+
+# Building executable
+pyinstaller==6.3.0 
